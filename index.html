@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de João Victor Santos de Sá — Desenvolvedor Front-end JavaScript">
+  <title>João Victor — Desenvolvedor Front-end</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO COM MENU ===== -->
+  <header class="header">
+    <a href="#inicio" class="logo">JV<span>.</span></a>
+    <nav class="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO (topo da página) ===== -->
+    <section class="hero" id="inicio">
+      <p class="hero-saudacao">Olá, eu sou 👋</p>
+      <h1>João Victor<span class="ponto">.</span></h1>
+      <p class="hero-titulo">Desenvolvedor Front-end</p>
+      <p class="hero-descricao">
+        Estudo na <strong>ETEC</strong> e construo interfaces web com
+        <strong>HTML</strong>, <strong>CSS</strong> e <strong>JavaScript</strong>.
+        Foco em código limpo, design responsivo e aprendizado constante.
+      </p>
+      <div class="hero-botoes">
+        <a href="#projetos" class="btn btn-primario">Ver projetos</a>
+        <a href="#contato" class="btn btn-secundario">Falar comigo</a>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="secao" id="sobre">
+      <p class="secao-numero">01 — Sobre</p>
+      <h2 class="secao-titulo">Quem sou eu</h2>
+      <div class="sobre-grid">
+        <div class="sobre-texto">
+          <p>
+            Curioso por tecnologia desde criança, hoje me dedico a me tornar
+            desenvolvedor front-end — transformando essa curiosidade em projetos reais.
+          </p>
+          <p>
+            Nos meus projetos, crio interfaces responsivas, desenvolvo a lógica
+            das aplicações, consumo APIs públicas e publico tudo no GitHub.
+          </p>
+          <p>
+            No momento, busco minha <strong>primeira oportunidade</strong> como
+            estagiário ou desenvolvedor front-end júnior — e também projetos
+            freelance de sites e landing pages.
+          </p>
+        </div>
+        <div class="sobre-skills">
+          <h3 class="skills-titulo">O que eu sei</h3>
+          <ul class="skills">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Flexbox &amp; Grid</li>
+            <li>Git &amp; GitHub</li>
+            <li>Responsividade</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJETOS ===== -->
+    <section class="secao secao-alternada" id="projetos">
+      <p class="secao-numero">02 — Projetos</p>
+      <h2 class="secao-titulo">Meus trabalhos</h2>
+      <p class="secao-descricao">Uma coleção dos projetos que desenvolvi. Clique para ver ao vivo ou no código.</p>
+
+      <div class="projetos-grid">
+
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="card-numero">01</div>
+          <div class="card-conteudo">
+            <h3>Portfólio Pessoal</h3>
+            <p>
+              Este site! Landing page feita com HTML5 e CSS3 puros,
+              layout responsivo com Grid e Flexbox, tema escuro e menu fixo.
+            </p>
+            <div class="card-tags">
+              <span>HTML</span><span>CSS</span><span>Responsivo</span>
+            </div>
+          </div>
+          <div class="card-botoes">
+            <a href="#inicio" class="card-btn">Ver ao vivo ↗</a>
+            <a href="https://github.com/v1ctor09" target="_blank" rel="noopener" class="card-btn card-btn-secundario">GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="card-numero">02</div>
+          <div class="card-conteudo">
+            <h3>To-Do List</h3>
+            <p>
+              Aplicação de lista de tarefas com JavaScript puro: adicionar,
+              concluir e excluir itens. Dados salvos no navegador com localStorage.
+            </p>
+            <div class="card-tags">
+              <span>JavaScript</span><span>DOM</span><span>localStorage</span>
+            </div>
+          </div>
+          <div class="card-botoes">
+            <span class="card-btn card-btn-desativado">Em breve</span>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="card-numero">03</div>
+          <div class="card-conteudo">
+            <h3>Pokédex</h3>
+            <p>
+              Consumo da PokeAPI com fetch: busca de pokémons, exibição de
+              dados dinâmicos na tela e tratamento de erros.
+            </p>
+            <div class="card-tags">
+              <span>JavaScript</span><span>API</span><span>fetch</span>
+            </div>
+          </div>
+          <div class="card-botoes">
+            <span class="card-btn card-btn-desativado">Em breve</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="secao" id="contato">
+      <p class="secao-numero">03 — Contato</p>
+      <h2 class="secao-titulo">Vamos conversar?</h2>
+      <p class="contato-texto">
+        Estou aberto a <strong>estágios</strong>, <strong>projetos freelance</strong>
+        e qualquer oportunidade de aprendizado. O melhor jeito de me chamar é por e-mail —
+        respondo rápido! 😉
+      </p>
+      <div class="contato-botoes">
+        <a href="mailto:joaobrgd8@gmail.com" class="btn btn-primario">joaobrgd8@gmail.com</a>
+        <a href="https://www.linkedin.com/in/v1ctor09/" target="_blank" rel="noopener" class="btn btn-secundario">LinkedIn</a>
+        <a href="https://github.com/v1ctor09" target="_blank" rel="noopener" class="btn btn-secundario">GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== RODAPÉ (estilo colunas) ===== -->
+  <footer class="footer">
+    <div class="footer-colunas">
+
+      <div class="footer-coluna">
+        <p class="footer-titulo">© 2026 João Victor</p>
+        <p class="footer-texto">Feito com HTML e CSS, do zero.</p>
+      </div>
+
+      <div class="footer-coluna">
+        <p class="footer-titulo">Navegação</p>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <div class="footer-coluna">
+        <p class="footer-titulo">Contato</p>
+        <a href="mailto:joaobrgd8@gmail.com">joaobrgd8@gmail.com</a>
+        <a href="https://www.linkedin.com/in/v1ctor09/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/v1ctor09" target="_blank" rel="noopener">GitHub</a>
+      </div>
+
+      <div class="footer-coluna">
+        <p class="footer-titulo">Localização</p>
+        <p class="footer-texto">Américo Brasiliense, SP<br>Brasil · Remoto</p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

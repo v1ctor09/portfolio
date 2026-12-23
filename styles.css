@@ -1,0 +1,424 @@
+/* =====================================================
+   PORTFÓLIO — João Victor (v1ctor09)
+   Projeto 1: Landing Page com HTML + CSS
+   Inspirado em mxb.dev (rodapé em colunas) e
+   ian.dunkerley.dev (cards de projeto)
+   ===================================================== */
+
+/* ===== VARIÁVEIS DE COR (fácil de trocar depois) ===== */
+:root {
+  --cor-fundo: #0f1220;
+  --cor-fundo-alt: #171b2e;
+  --cor-cartao: #1e2340;
+  --cor-texto: #e6e8f0;
+  --cor-texto-suave: #9aa0b8;
+  --cor-destaque: #4f8cff;
+  --cor-destaque-claro: #7aa8ff;
+  --cor-borda: #2a3050;
+}
+
+/* ===== RESET BÁSICO ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* rolagem suave ao clicar no menu */
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+/* ===== CABEÇALHO ===== */
+.header {
+  position: sticky; /* fica fixo no topo ao rolar */
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 6%;
+  background-color: rgba(15, 18, 32, 0.9);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--cor-borda);
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--cor-texto);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--cor-destaque);
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav a {
+  color: var(--cor-texto-suave);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: var(--cor-destaque-claro);
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding: 6rem 6% 4rem;
+  max-width: 900px;
+}
+
+.hero-saudacao {
+  color: var(--cor-destaque);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem); /* cresce conforme a tela */
+  line-height: 1.1;
+}
+
+.ponto {
+  color: var(--cor-destaque);
+}
+
+.hero-titulo {
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  color: var(--cor-texto-suave);
+  margin: 0.5rem 0 1.5rem;
+}
+
+.hero-descricao {
+  font-size: 1.05rem;
+  color: var(--cor-texto-suave);
+  max-width: 600px;
+  margin-bottom: 2rem;
+}
+
+.hero-descricao strong {
+  color: var(--cor-texto);
+}
+
+.hero-botoes {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ===== BOTÕES ===== */
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: transform 0.2s, background-color 0.2s;
+  display: inline-block;
+}
+
+.btn:hover {
+  transform: translateY(-2px); /* sobe um pouquinho ao passar o mouse */
+}
+
+.btn-primario {
+  background-color: var(--cor-destaque);
+  color: #fff;
+}
+
+.btn-primario:hover {
+  background-color: var(--cor-destaque-claro);
+}
+
+.btn-secundario {
+  border: 1px solid var(--cor-borda);
+  color: var(--cor-texto);
+}
+
+.btn-secundario:hover {
+  border-color: var(--cor-destaque);
+}
+
+/* ===== SEÇÕES ===== */
+.secao {
+  padding: 4rem 6%;
+}
+
+.secao-alternada {
+  background-color: var(--cor-fundo-alt);
+}
+
+/* número da seção estilo "01 — Sobre" */
+.secao-numero {
+  color: var(--cor-destaque);
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.secao-titulo {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  position: relative;
+  display: inline-block;
+}
+
+.secao-titulo::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 50px;
+  height: 4px;
+  background-color: var(--cor-destaque);
+  border-radius: 2px;
+}
+
+.secao-descricao {
+  color: var(--cor-texto-suave);
+  margin: 1.5rem 0 2.5rem;
+  max-width: 600px;
+}
+
+/* ===== SOBRE (Grid de 2 colunas) ===== */
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* 2/3 texto, 1/3 skills */
+  gap: 2.5rem;
+  align-items: start;
+  margin-top: 2rem;
+}
+
+.sobre-texto p {
+  color: var(--cor-texto-suave);
+  margin-bottom: 1rem;
+}
+
+.skills-titulo {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  color: var(--cor-texto);
+}
+
+.skills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.skills li {
+  background-color: var(--cor-cartao);
+  border: 1px solid var(--cor-borda);
+  color: var(--cor-destaque-claro);
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px; /* formato de pílula */
+  font-size: 0.9rem;
+}
+
+/* ===== PROJETOS — cards estilo ian.dunkerley.dev ===== */
+.projetos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: var(--cor-cartao);
+  border: 1px solid rgba(79, 140, 255, 0.12);
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: relative;
+  /* "brilho" azul em volta do card (inspiração: ian) */
+  box-shadow: 0 0 1rem 0.5rem rgba(79, 140, 255, 0.06);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(79, 140, 255, 0.5);
+  box-shadow: 0 0 2rem 0.5rem rgba(79, 140, 255, 0.15);
+}
+
+.card-numero {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--cor-destaque);
+  letter-spacing: 2px;
+}
+
+.card-conteudo {
+  flex: 1; /* empurra os botões pro fim */
+}
+
+.card h3 {
+  margin-bottom: 0.75rem;
+  font-size: 1.15rem;
+}
+
+.card p {
+  color: var(--cor-texto-suave);
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+}
+
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.card-tags span {
+  font-size: 0.78rem;
+  color: var(--cor-destaque-claro);
+  background-color: rgba(79, 140, 255, 0.12);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+}
+
+.card-botoes {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.card-btn {
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--cor-fundo);
+  background-color: var(--cor-destaque);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.card-btn:hover {
+  background-color: var(--cor-destaque-claro);
+  transform: translateY(-2px);
+}
+
+.card-btn-secundario {
+  background-color: transparent;
+  border: 1px solid var(--cor-borda);
+  color: var(--cor-texto);
+}
+
+.card-btn-secundario:hover {
+  background-color: transparent;
+  border-color: var(--cor-destaque);
+}
+
+.card-btn-desativado {
+  background-color: var(--cor-borda);
+  color: var(--cor-texto-suave);
+  cursor: not-allowed;
+}
+
+.card-btn-desativado:hover {
+  transform: none;
+}
+
+/* ===== CONTATO ===== */
+.contato-texto {
+  color: var(--cor-texto-suave);
+  max-width: 550px;
+  margin: 1.5rem 0 2rem;
+  font-size: 1.05rem;
+}
+
+.contato-botoes {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ===== RODAPÉ EM COLUNAS (inspiração: mxb.dev) ===== */
+.footer {
+  border-top: 1px solid var(--cor-borda);
+  background-color: var(--cor-fundo-alt);
+}
+
+.footer-colunas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 colunas */
+  gap: 2rem;
+  padding: 3rem 6%;
+}
+
+.footer-titulo {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+  color: var(--cor-texto);
+}
+
+.footer-coluna a {
+  display: block;
+  color: var(--cor-texto-suave);
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 0.2rem 0;
+  transition: color 0.2s;
+}
+
+.footer-coluna a:hover {
+  color: var(--cor-destaque-claro);
+}
+
+.footer-texto {
+  color: var(--cor-texto-suave);
+  font-size: 0.9rem;
+}
+
+/* =====================================================
+   RESPONSIVIDADE — o site se adapta ao celular
+   ===================================================== */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  .hero {
+    padding: 3rem 6%;
+  }
+
+  .sobre-grid {
+    grid-template-columns: 1fr; /* vira 1 coluna no celular */
+  }
+
+  .footer-colunas {
+    grid-template-columns: 1fr 1fr; /* 2 colunas no celular */
+    gap: 1.5rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .card-botoes {
+    flex-direction: column;
+  }
+}
