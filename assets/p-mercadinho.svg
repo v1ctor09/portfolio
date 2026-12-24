@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Prévia do projeto MEUMERCADO">
+  <defs>
+    <linearGradient id="ml-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe600"/>
+      <stop offset="1" stop-color="#ffd400"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#ml-bg)"/>
+
+  <!-- header branco -->
+  <rect x="0" y="0" width="640" height="58" fill="#fff"/>
+  <text x="26" y="38" font-family="Arial Black, Arial" font-size="21" font-weight="900" fill="#2d3277">MEUMERCADO</text>
+  <rect x="210" y="16" width="270" height="28" rx="4" fill="#f2f2f2" stroke="#e0e0e0"/>
+  <circle cx="464" cy="30" r="7" fill="none" stroke="#666" stroke-width="2.5"/>
+  <line x1="469" y1="35" x2="475" y2="41" stroke="#666" stroke-width="2.5" stroke-linecap="round"/>
+  <g stroke="#2d3277" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M540 22h4l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L561 26h-17"/>
+  </g>
+  <circle cx="549" cy="39" r="2.4" fill="#2d3277"/><circle cx="557" cy="39" r="2.4" fill="#2d3277"/>
+  <circle cx="566" cy="18" r="8" fill="#3483fa"/>
+  <text x="566" y="22" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+
+  <!-- banner azul -->
+  <rect x="26" y="78" width="588" height="118" rx="12" fill="#3483fa"/>
+  <circle cx="560" cy="100" r="60" fill="#ffe600" opacity="0.3"/>
+  <rect x="48" y="98" width="150" height="20" rx="10" fill="#ffe600"/>
+  <text x="60" y="113" font-family="Arial" font-size="11" font-weight="bold" fill="#1f2a7a">SEMANA DO CONSUMIDOR</text>
+  <text x="48" y="152" font-family="Arial Black, Arial" font-size="30" font-weight="900" fill="#fff">ATÉ 40% OFF</text>
+  <text x="48" y="178" font-family="Arial" font-size="13" fill="#dbe9ff">Frete grátis em produtos selecionados</text>
+
+  <!-- cards de produto -->
+  <g>
+    <g>
+      <rect x="26" y="216" width="180" height="126" rx="10" fill="#fff"/>
+      <rect x="42" y="230" width="148" height="56" rx="6" fill="#eef3ff"/>
+      <rect x="88" y="242" width="56" height="34" rx="5" fill="#2f3542"/>
+      <rect x="96" y="248" width="40" height="22" rx="3" fill="#8ed6ff"/>
+      <text x="42" y="308" font-family="Arial" font-size="18" font-weight="bold" fill="#333">R$ 349,90</text>
+      <text x="42" y="328" font-family="Arial" font-size="11" fill="#00a650">12x sem juros · Frete grátis</text>
+    </g>
+    <g>
+      <rect x="230" y="216" width="180" height="126" rx="10" fill="#fff"/>
+      <rect x="246" y="230" width="148" height="56" rx="6" fill="#f0fbf4"/>
+      <path d="M262 274 q-2 -14 12 -18 l20 -7 q11 -4 20 1 l25 13 q12 6 12 16 q0 8 -11 8 h-66 q-12 0 -12 -13 Z" fill="#3483fa"/>
+      <rect x="246" y="300" width="148" height="0" fill="none"/>
+      <text x="246" y="308" font-family="Arial" font-size="18" font-weight="bold" fill="#333">R$ 279,90</text>
+      <text x="246" y="328" font-family="Arial" font-size="11" fill="#00a650">-35% · 12x sem juros</text>
+    </g>
+    <g>
+      <rect x="434" y="216" width="180" height="126" rx="10" fill="#fff"/>
+      <rect x="450" y="230" width="148" height="56" rx="6" fill="#fdf6ec"/>
+      <path d="M500 286 L507 240 h44 l7 46 Z" fill="#aab2bf"/>
+      <rect x="503" y="236" width="48" height="7" rx="3.5" fill="#7d8593"/>
+      <path d="M549 248 l16 -8 -3 15 Z" fill="#aab2bf"/>
+      <path d="M550 256 q21 4 17 25 q-3 16 -18 15" fill="none" stroke="#2f3542" stroke-width="7" stroke-linecap="round"/>
+      <text x="450" y="308" font-family="Arial" font-size="18" font-weight="bold" fill="#333">R$ 129,90</text>
+      <text x="450" y="328" font-family="Arial" font-size="11" fill="#888">12x R$ 10,82 sem juros</text>
+    </g>
+  </g>
+</svg>

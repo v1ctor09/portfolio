@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Prévia do projeto Lista de Tarefas">
+  <defs>
+    <linearGradient id="td-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241b45"/>
+      <stop offset="1" stop-color="#171233"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#td-bg)"/>
+  <circle cx="600" cy="40" r="120" fill="#7c5cff" opacity="0.18"/>
+  <circle cx="60" cy="330" r="100" fill="#00e5a0" opacity="0.10"/>
+
+  <!-- app card -->
+  <g>
+    <rect x="120" y="34" width="400" height="294" rx="18" fill="#151a26" stroke="#2a3150" stroke-width="2"/>
+
+    <!-- header -->
+    <text x="150" y="78" font-family="Arial Black, Arial" font-size="22" font-weight="900" fill="#fff">Minhas tarefas</text>
+    <text x="150" y="100" font-family="Arial" font-size="12" fill="#93a0b8">3 de 5 concluídas hoje</text>
+    <rect x="430" y="56" width="64" height="30" rx="15" fill="#7c5cff"/>
+    <text x="462" y="76" font-family="Arial" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">＋</text>
+
+    <!-- barra de progresso -->
+    <rect x="150" y="114" width="344" height="8" rx="4" fill="#242c3f"/>
+    <rect x="150" y="114" width="206" height="8" rx="4" fill="#00e5a0"/>
+
+    <!-- tarefas -->
+    <g font-family="Arial" font-size="14">
+      <!-- feita 1 -->
+      <rect x="150" y="138" width="344" height="42" rx="10" fill="#1b2130"/>
+      <rect x="166" y="151" width="17" height="17" rx="5" fill="#00e5a0"/>
+      <path d="M170 160 l4 4 l8 -9" stroke="#0b0e14" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="196" y="164" fill="#7f8ba3" text-decoration="line-through">Finalizar portfólio</text>
+
+      <!-- feita 2 -->
+      <rect x="150" y="188" width="344" height="42" rx="10" fill="#1b2130"/>
+      <rect x="166" y="201" width="17" height="17" rx="5" fill="#00e5a0"/>
+      <path d="M170 210 l4 4 l8 -9" stroke="#0b0e14" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="196" y="214" fill="#7f8ba3" text-decoration="line-through">Responder e-mails</text>
+
+      <!-- pendente -->
+      <rect x="150" y="238" width="344" height="42" rx="10" fill="#1b2130" stroke="#7c5cff" stroke-width="2"/>
+      <rect x="166" y="251" width="17" height="17" rx="5" fill="none" stroke="#7c5cff" stroke-width="2"/>
+      <text x="196" y="265" fill="#e8ecf4">Estudar JavaScript avançado</text>
+      <g fill="#7c5cff">
+        <circle cx="466" cy="259" r="3"/><circle cx="476" cy="259" r="3"/><circle cx="486" cy="259" r="3"/>
+      </g>
+
+      <!-- pendente 2 -->
+      <rect x="150" y="288" width="344" height="42" rx="10" fill="#1b2130"/>
+      <rect x="166" y="301" width="17" height="17" rx="5" fill="none" stroke="#3a4150" stroke-width="2"/>
+      <text x="196" y="315" fill="#93a0b8">Organizar repositórios no GitHub</text>
+    </g>
+  </g>
+
+  <!-- cursor / drag -->
+  <g transform="translate(468 240)">
+    <path d="M0 0 L0 22 L6 17 L10 26 L14 24 L10 15 L18 15 Z" fill="#fff" stroke="#0b0e14" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Prévia do projeto App de Clima">
+  <defs>
+    <linearGradient id="cw-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123a63"/>
+      <stop offset="1" stop-color="#2d7dd2"/>
+    </linearGradient>
+    <linearGradient id="cw-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16233a"/>
+      <stop offset="1" stop-color="#101a2c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#cw-sky)"/>
+
+  <!-- nuvens de fundo -->
+  <g fill="#ffffff" opacity="0.14">
+    <ellipse cx="120" cy="80" rx="70" ry="26"/>
+    <ellipse cx="170" cy="70" rx="50" ry="22"/>
+    <ellipse cx="530" cy="120" rx="80" ry="28"/>
+    <ellipse cx="480" cy="110" rx="48" ry="20"/>
+  </g>
+
+  <!-- sol -->
+  <circle cx="540" cy="76" r="42" fill="#ffd166"/>
+  <g stroke="#ffd166" stroke-width="6" stroke-linecap="round" opacity="0.8">
+    <line x1="540" y1="14" x2="540" y2="4"/>
+    <line x1="602" y1="76" x2="612" y2="76"/>
+    <line x1="584" y1="32" x2="592" y2="24"/>
+    <line x1="596" y1="120" x2="604" y2="128"/>
+  </g>
+
+  <!-- card principal -->
+  <g>
+    <rect x="48" y="52" width="300" height="256" rx="18" fill="url(#cw-card)" stroke="#2c3d58" stroke-width="2"/>
+    <text x="76" y="94" font-family="Arial" font-size="17" font-weight="bold" fill="#fff">São Paulo, BR</text>
+    <text x="76" y="118" font-family="Arial" font-size="12" fill="#8fa5c4">Quarta, 24 de dezembro · Parcialmente nublado</text>
+
+    <!-- ícone nuvem + sol -->
+    <circle cx="112" cy="186" r="24" fill="#ffd166"/>
+    <g fill="#dce9f8">
+      <ellipse cx="128" cy="200" rx="42" ry="22"/>
+      <ellipse cx="156" cy="192" rx="30" ry="18"/>
+    </g>
+
+    <text x="210" y="212" font-family="Arial Black, Arial" font-size="58" font-weight="900" fill="#fff">27°</text>
+    <text x="76" y="252" font-family="Arial" font-size="13" fill="#8fa5c4">Sensação 29° · Umidade 64%</text>
+
+    <!-- barra de dias -->
+    <g font-family="Arial" font-size="11" fill="#8fa5c4" text-anchor="middle">
+      <text x="94" y="288">QUI</text><text x="146" y="288">SEX</text>
+      <text x="198" y="288">SÁB</text><text x="250" y="288">DOM</text>
+      <text x="302" y="288">SEG</text>
+    </g>
+    <g fill="#ffd166">
+      <circle cx="94" cy="270" r="6"/><circle cx="146" cy="270" r="6"/>
+      <circle cx="250" cy="270" r="6"/><circle cx="302" cy="270" r="6"/>
+    </g>
+    <circle cx="198" cy="270" r="6" fill="#7fb3e8"/>
+  </g>
+
+  <!-- caixa de busca -->
+  <g>
+    <rect x="376" y="52" width="216" height="46" rx="23" fill="#ffffff"/>
+    <circle cx="406" cy="75" r="9" fill="none" stroke="#5b6b85" stroke-width="3"/>
+    <line x1="413" y1="82" x2="421" y2="90" stroke="#5b6b85" stroke-width="3" stroke-linecap="round"/>
+    <text x="434" y="80" font-family="Arial" font-size="14" fill="#5b6b85">Buscar cidade...</text>
+  </g>
+
+  <!-- cards de cidades -->
+  <g>
+    <rect x="376" y="120" width="102" height="86" rx="12" fill="#ffffff" opacity="0.95"/>
+    <text x="392" y="146" font-family="Arial" font-size="12" font-weight="bold" fill="#123a63">Rio</text>
+    <text x="392" y="180" font-family="Arial Black, Arial" font-size="24" font-weight="900" fill="#123a63">31°</text>
+    <circle cx="452" cy="140" r="10" fill="#ffd166"/>
+
+    <rect x="490" y="120" width="102" height="86" rx="12" fill="#ffffff" opacity="0.95"/>
+    <text x="506" y="146" font-family="Arial" font-size="12" font-weight="bold" fill="#123a63">Recife</text>
+    <text x="506" y="180" font-family="Arial Black, Arial" font-size="24" font-weight="900" fill="#123a63">33°</text>
+    <circle cx="566" cy="140" r="10" fill="#ffd166"/>
+
+    <rect x="376" y="220" width="216" height="88" rx="12" fill="#ffffff" opacity="0.95"/>
+    <text x="396" y="248" font-family="Arial" font-size="12" font-weight="bold" fill="#123a63">Previsão da semana</text>
+    <g stroke="#2d7dd2" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M396 288 L440 274 L484 282 L528 262 L572 270"/>
+    </g>
+    <g fill="#2d7dd2">
+      <circle cx="396" cy="288" r="4"/><circle cx="440" cy="274" r="4"/>
+      <circle cx="484" cy="282" r="4"/><circle cx="528" cy="262" r="4"/>
+      <circle cx="572" cy="270" r="4"/>
+    </g>
+  </g>
+</svg>
