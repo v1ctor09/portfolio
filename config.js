@@ -57,6 +57,15 @@ const SITE = {
       demo: "https://v1ctor09.github.io/meumercado/",
       code: "https://github.com/v1ctor09/meumercado",
     },
+    {
+      title: "Clima Agora",
+      destaque: true,
+      thumb: "assets/p-clima.svg",
+      desc: "Previsão do tempo por cidade com dados ao vivo via API REST (Open-Meteo): busca com sugestões, teclado, estados de loading/erro e previsão de 5 dias. JavaScript puro com fetch.",
+      tags: ["HTML", "CSS", "JavaScript"],
+      demo: "https://v1ctor09.github.io/clima-app/",
+      code: "https://github.com/v1ctor09/clima-app",
+    },
     /* 👆 Para adicionar projetos novos: copie este bloco, cole abaixo
        e mude title, thumb, desc, tags, demo e code. */
   ],
